@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>簡湘霓｜個人履歷</title>
+
+<style>
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+    margin: 0;
+    background: #f5f7fa;
+}
+
+/* 容器 */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* 上方區塊 */
+.header {
+    background: linear-gradient(135deg, #6c9cff, #8fd3f4);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.header img {
+    width: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+}
+
+/* 內容 */
+.content {
+    padding: 30px;
+}
+
+h2 {
+    border-left: 5px solid #6c9cff;
+    padding-left: 10px;
+    color: #333;
+}
+
+/* 個人資訊 */
+.info p {
+    margin: 8px 0;
+}
+
+/* 興趣區塊 */
+.hobby {
+    display: flex;
+    gap: 15px;
+}
+
+.hobby div {
+    background: #eef3ff;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+/* 按鈕 */
+button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    background: #6c9cff;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4f7de0;
+}
+
+/* 隱藏區塊 */
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- 頭像 -->
+    <div class="header">
+        <img src="images/photo.jpeg" alt="個人照片">
+        <h1>簡湘霓</h1>
+        <p>亞洲大學｜聽語系</p>
+    </div>
+
+    <div class="content">
+
+        <!-- 基本資料 -->
+        <h2>基本資料</h2>
+        <div class="info">
+            <p><strong>學號：</strong>114018077</p>
+            <p><strong>姓名：</strong>簡湘霓</p>
+            <p><strong>來自：</strong>綠豆_嘉義人</p>
+            <p><strong>就讀：</strong>亞洲大學 聽語系</p>
+        </div>
+
+        <!-- 興趣 -->
+        <h2>興趣</h2>
+        <div class="hobby">
+            <div>🍳 做料理</div>
+            <div>💤 睡覺</div>
+            <div>🎧 聽音樂</div>
+            <div>📍 探店</div>
+        </div>
+
+        <!-- 座右銘 -->
+        <h2>座右銘</h2>
+        <p>「慢慢來，比較快。」</p>
+
+        <!-- 經歷 -->
+         <h2>大學經歷</h2>
+         <p>聽語之夜 手語舞組</p>
+         <p>聽語營 器材組</p>
+         <p>聽語系授袍典禮 器材組</p>
+
+        <!-- 計畫 -->
+        <h2>近期計畫</h2>
+        <p>去看盧廣仲 HeartBreakFast 傷心早餐店演唱會 🎤</p>
+        <h2>遠期計畫</h2>
+        <p>財富自由、吃早午餐不看價目表</p>
+
+        <button onclick="showMessage()">點我看看小彩蛋</button>
+        <p id="message" class="hidden"></p>
+
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    const msg = document.getElementById("message");
+    msg.classList.remove("hidden");
+    msg.innerHTML = "✨ 每個人都有屬於自己的步調，慢慢來也能在其中發現驚喜！";
+}
+</script>
+
+</body>
+</html>
